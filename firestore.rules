@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 默认拒绝所有读写，只允许你自己的插件通过规则校验写入
+    match /vocabulary/{docId} {
+      allow create: if request.resource.data.keys().hasAll(['text', 'type', 'result', 'url', 'title', 'schemaVersion'])
+                    && request.resource.data.text is string
+                    && request.resource.data.text.size() > 0
+                    && request.resource.data.text.size() <= 2000;
+      allow read, update, delete: if false;
+    }
+  }
+}
