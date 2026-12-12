@@ -11,32 +11,32 @@
 
 ## 📸 效果展示
 
-<div align="center">
-  <img src="images/demo-1.png" width="800" alt="划词解析演示" />
-  <p><em>图 1：网页划词</em></p>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="images/demo-2.png" width="800" alt="悬浮球主动查询" />
-  <p><em>图 2：划词解析</em></p>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="images/demo-3.png" width="800" alt="加入生词本" />
-  <p><em>图 3：右下角悬浮球</em></p>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="images/demo-4.png" width="800" alt="Firebase 数据库存储" />
-  <p><em>图 4：输入单词解析</em></p>
-</div>
----
+<table align="center" border="0">
+  <tr>
+    <td align="center" width="50%">
+      <img src="demo-1.png" width="100%" alt="划词解析演示" />
+      <br />
+      <em>图 1：网页划词</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="demo-2.png" width="100%" alt="悬浮球主动查询" />
+      <br />
+      <em>图 2：划词解析</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="demo-3.png" width="100%" alt="一键加入生词本" />
+      <br />
+      <em>图 3：右下角悬浮球</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="demo-4.png" width="100%" alt="Firebase 数据库存储" />
+      <br />
+      <em>图 4：输入并解析</em>
+    </td>
+  </tr>
+</table>
 
 ## 1. 项目结构
 
