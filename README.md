@@ -9,6 +9,33 @@
 - 解析结果可一键加入 Firebase Firestore 生词本；
 - 保存内容包含原文、解析结果、当前网页 URL、网页标题和服务器时间戳。
 
+## 📸 效果展示
+
+<div align="center">
+  <img src="images/demo-1.png" width="800" alt="划词解析演示" />
+  <p><em>图 1：网页划词</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="images/demo-2.png" width="800" alt="悬浮球主动查询" />
+  <p><em>图 2：划词解析</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="images/demo-3.png" width="800" alt="加入生词本" />
+  <p><em>图 3：右下角悬浮球</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="images/demo-4.png" width="800" alt="Firebase 数据库存储" />
+  <p><em>图 4：输入单词解析</em></p>
+</div>
 ---
 
 ## 1. 项目结构
